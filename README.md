@@ -1,69 +1,110 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:080C18,100:063B50&height=190&section=header&text=RIZKI%20WIJAYA&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=STUDENT%20%7C%20ASPIRING%20DEVELOPER&descSize=15&descAlignY=68" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Exploring+Technology;Building+Android+Applications;Learning+Through+Experimentation;Turning+Ideas+Into+Projects" /><br/>""GitHub" (https://img.shields.io/badge/GitHub-rizkiwijay133--commits-181717?style=flat-square&logo=github)" (https://github.com/rizkiwijay133-commits)
-""Profile Views" (https://komarev.com/ghpvc/?username=rizkiwijay133-commits&style=flat-square&color=0891B2&label=PROFILE+VIEWS)" (https://github.com/rizkiwijay133-commits)
+<div align="center">
 
-</div>---
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:0A1128,100:00E5FF&height=210&section=header&text=Rizki%20Wijaya&fontColor=FFFFFF&fontSize=52&fontAlignY=36&animation=fadeIn" width="100%" alt="Rizki Wijaya" />
 
-About Me
+<a href="https://github.com/rizkiwijay133-commits">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Rizki+Wijaya;Building+FloatDesk+for+Android;Exploring+Linux+and+Open+Source" alt="Typing introduction" />
+</a>
 
-Hi! I'm Rizki Wijaya, a student and technology enthusiast from Indonesia.
+**Student &nbsp;|&nbsp; Aspiring Software Developer**<br />
+Indonesia
 
-I'm interested in software development, Android customization, Linux environments, and open-source technology.
+<a href="https://github.com/rizkiwijay133-commits">github.com/rizkiwijay133-commits</a>
 
-I enjoy experimenting with technology, exploring how systems work, and developing useful applications.
+<img src="https://komarev.com/ghpvc/?username=rizkiwijay133-commits&label=PROFILE+VIEWS&color=00E5FF&style=flat-square" alt="Profile views" />
 
-- Currently developing FloatDesk
-- Exploring Android and Linux environments
-- Learning software development
-- Interested in UI/UX and open-source projects
+</div>
 
-Tech Stack
+<br />
 
-<div align="center">Development
+<h2 align="center">About Me</h2>
 
-<img src="https://skillicons.dev/icons?i=kotlin,python,java&theme=dark" />Tools & Platforms
+<p align="center">
+I am a student from Indonesia with an interest in software development,<br />
+Android, Linux, and open source. I learn by building, experimenting,<br />
+and improving one detail at a time.
+</p>
 
-<img src="https://skillicons.dev/icons?i=androidstudio,linux,debian,git,github,vscode,gradle&theme=dark" /></div>Featured Project
+<p align="center">
+Currently developing <a href="https://github.com/rizkiwijay133-commits/FloatDesk"><b>FloatDesk</b></a>.
+</p>
 
-<div align="center">FloatDesk
+<br />
 
-Android Floating Sidebar Application
+<h2 align="center">Tech Stack</h2>
 
-""Repository" (https://img.shields.io/badge/Explore-FloatDesk-00D9FF?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/rizkiwijay133-commits/FloatDesk)
+<p align="center"><sub>Technologies and tools I use and explore</sub></p>
 
-</div>FloatDesk is a personal Android application project designed to provide a convenient floating sidebar experience with a modern mobile-inspired interface.
+<p align="center">
+  <b>Languages</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=kotlin,python,java&theme=dark" alt="Kotlin, Python, Java" />
+</p>
 
-Project Highlights
+<p align="center">
+  <b>Tools &amp; Platforms</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=androidstudio,linux,debian,git,github,vscode,gradle&theme=dark" alt="Android Studio, Linux, Debian, Git, GitHub, VS Code, Gradle" />
+</p>
 
-- Floating sidebar interface
-- Gesture-based interaction
-- Quick access functionality
-- Custom interface experimentation
-- Native Android development using Kotlin
+<br />
 
-Repository: "github.com/rizkiwijay133-commits/FloatDesk" (https://github.com/rizkiwijay133-commits/FloatDesk)
+<h2 align="center">Featured Project</h2>
 
-GitHub Statistics
+<h3 align="center"><a href="https://github.com/rizkiwijay133-commits/FloatDesk">FloatDesk</a></h3>
 
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=rizkiwijay133-commits&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizkiwijay133-commits&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" /><br/><img width="95%" src="https://streak-stats.demolab.com?user=rizkiwijay133-commits&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" /></div>Contribution Activity
+<p align="center">
+An Android floating sidebar application with a modern interface,<br />
+designed to keep shortcuts within easy reach.
+</p>
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=rizkiwijay133-commits&bg_color=0D1117&color=00D9FF&line=0891B2&point=FFFFFF&area=true&hide_border=true" width="100%" /></div>Currently Learning
+<p align="center">
+  <code>Floating Sidebar</code> &nbsp;
+  <code>Gesture Interaction</code> &nbsp;
+  <code>Quick Access</code> &nbsp;
+  <code>Custom UI</code>
+</p>
 
-Field| Focus
-Android| Native application development
-Kotlin| Android programming
-Python| Application development
-Linux| System environments
-Git| Version control
-UI/UX| Interface design
+<p align="center">
+  <a href="https://github.com/rizkiwijay133-commits/FloatDesk"><b>View Repository →</b></a>
+</p>
 
----
+<br />
 
-<div align="center">BUILD. LEARN. IMPROVE.
+<h2 align="center">GitHub Statistics</h2>
 
-Every project starts with an idea.
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rizkiwijay133-commits&theme=tokyonight" height="175" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rizkiwijay133-commits&theme=tokyonight" height="175" alt="Top Languages" />
+</p>
 
-<br/>""GitHub" (https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github)" (https://github.com/rizkiwijay133-commits)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rizkiwijay133-commits&background=0A1128&border=00E5FF&ring=00E5FF&fire=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E&stroke=1F2A44" height="180" alt="GitHub Streak" />
+</p>
 
-<sub>Thanks for visiting my profile.</sub>
+<br />
+
+<h2 align="center">Contribution Activity</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rizkiwijay133-commits&bg_color=0A1128&color=C9D1D9&line=00E5FF&point=FFFFFF&area=true&area_color=00E5FF&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+</p>
+
+<br />
+
+<h2 align="center">Currently Learning</h2>
+
+<p align="center">
+  <b>Android Development</b> &nbsp;·&nbsp; <b>Kotlin</b> &nbsp;·&nbsp; <b>Python</b><br />
+  <b>Linux</b> &nbsp;·&nbsp; <b>UI/UX</b> &nbsp;·&nbsp; <b>Git</b>
+</p>
+
+<br />
+
+<div align="center">
+
+<i>Learning with curiosity, building with intention.</i>
+
+<a href="https://github.com/rizkiwijay133-commits"><b>@rizkiwijay133-commits</b></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:0A1128,100:00E5FF&height=110&section=footer" width="100%" alt="" />
 
 </div>
