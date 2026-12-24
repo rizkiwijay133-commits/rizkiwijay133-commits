@@ -1,161 +1,161 @@
 <div align="center">
 
-```text
-╔══════════════════════════════════════════════════╗
-║                                                  ║
-║   R Y O   Y A M A D A       [ ONLINE ]           ║
-║                                                  ║
-║       /\_/\\                                     ║
-║      ( o.o )       RIZKI WIJAYA                  ║
-║       > ^ <        DEVELOPER PROFILE             ║
-║                                                  ║
-║   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━    ║
-║                                                  ║
-║       [ LEARN ] [ BUILD ] [ REPEAT ]              ║
-║                                                  ║
-╚══════════════════════════════════════════════════╝
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10182B,40:244C78,100:6CA6D9&height=180&section=header&text=RIZKI%20WIJAYA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=PIXEL%20WORLD%20%2F%20DEVELOPER%20PROFILE&descAlignY=60&descSize=14" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=16&duration=2500&pause=900&color=73C5FF&center=true&vCenter=true&width=500&lines=Hello%2C+World!;Welcome+to+my+digital+space.;Building+ideas+into+reality." />STUDENT ・ DEVELOPER ・ TECH ENTHUSIAST
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=17&duration=2500&pause=1000&color=83C9FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+little+world!;Student+%7C+Developer+%7C+Tech+Enthusiast;Building+things+with+curiosity." />
 
-"ABOUT" (#about) • "PROJECTS" (#projects) • "STACK" (#stack) • "STATS" (#stats)
+<br/>
 
-</div>---
+`✦` ─────── `♪` ─────── `✧` ─────── `♫` ─────── `✦`
 
-<a id="about"></a>
+**✧ STUDENT ・ ANDROID DEVELOPER ・ TECH ENTHUSIAST ✧**
 
-"01 // ABOUT ME"
+`[ PROFILE STATUS: ONLINE ]` ` [ LOCATION: INDONESIA ]`
 
-Name: Rizki Wijaya
-Username: rizkiwijay133-commits
-Occupation: Student
-Location: Indonesia
+<br/>
 
-Interests:
-  - Android Development
-  - Linux & Termux
-  - Software Development
-  - UI Customization
-  - Technology Experiments
+[ ABOUT ](#-about-me) ・ [ PROJECTS ](#-featured-projects) ・ [ SKILLS ](#-tech-stack) ・ [ STATS ](#-github-statistics)
 
-Current Projects:
-  - FloatDesk
-  - MUSIX
-
-Philosophy: "Learn by building."
-
-Hello! I'm Rizki, a student interested in technology and software development.
-
-I enjoy experimenting with Android, exploring Linux environments, customizing interfaces, and turning random ideas into real projects.
-
-I believe the best way to understand technology is to build something with it.
+</div>
 
 ---
 
-<a id="projects"></a>
+<div align="center">
 
-"02 // PROJECT ARCHIVE"
+### ✦ 01 — ABOUT ME ✦
 
-"01. FloatDesk"
+*「A little curiosity can create something interesting.」*
 
-Android Floating Interface Experiment
+</div>
 
-An Android application focused on floating sidebar functionality and desktop-inspired multitasking.
+I'm **Rizki Wijaya**, a student who enjoys exploring technology, software development, Android customization, and Linux environments.
 
-- Customizable sidebar
-- Floating app launcher
+I like experimenting with ideas, creating applications, and learning how things work behind the interface.
+
+```yaml
+profile:
+  name: Rizki Wijaya
+  username: rizkiwijay133-commits
+  occupation: Student
+  country: Indonesia
+
+interests:
+  - Android Development
+  - Linux & Termux
+  - Software Engineering
+  - UI / UX Experiments
+  - Creative Technology
+
+currently_working_on:
+  - FloatDesk
+  - MUSIX
+
+favorite_quote: "Build what you wish existed."
+
+<div align="center">"☁" "✦" "♪" "✧" "☾" "♫" "✦" "☁"
+
+</div>---
+
+<div align="center">✦ 02 — FEATURED PROJECTS ✦
+
+Things I've built with curiosity and a lot of experiments.
+
+</div><table>
+<tr>
+<td width="50%" valign="top"><div align="center">◈ FloatDesk
+
+"ANDROID APPLICATION"
+
+</div>An Android application exploring desktop-inspired multitasking through a customizable floating sidebar.
+
+Features
+
+- Floating sidebar
+- App launcher
 - Overlay interface
-- Personalization features
+- Customization settings
+- Multitasking experiments
 
-" OPEN REPOSITORY →" (https://github.com/rizkiwijay133-commits/FloatDesk)
+<div align="center">"↗ OPEN PROJECT" (https://github.com/rizkiwijay133-commits/FloatDesk)
 
-"02. MUSIX"
+</div></td>
+<td width="50%" valign="top"><div align="center">◈ MUSIX
 
-Terminal Music Player
+"TERMINAL MUSIC PLAYER"
 
-A terminal-based music player designed to provide a unique music experience through the command line.
+</div>A terminal-based music player designed to bring music playback into a clean command-line environment.
+
+Features
 
 - Music search and playback
 - Keyboard navigation
 - Cross-platform support
-- Hidden achievements
-- Secret Easter eggs
+- Secret achievements
+- Hidden Easter eggs
 
-" EXPLORE MY REPOSITORIES →" (https://github.com/rizkiwijay133-commits?tab=repositories)
+<div align="center">"↗ EXPLORE REPOSITORIES" (https://github.com/rizkiwijay133-commits?tab=repositories)
 
----
+</div></td>
+</tr>
+</table>---
 
-<a id="stack"></a>
+<div align="center">✦ 03 — TECH STACK ✦
 
-"03 // TECH STACK"
+Tools and technologies I explore.
 
-<div align="center"><img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,linux,bash,python,git,github,vscode&theme=dark" /></div>ANDROID DEVELOPMENT  [ IN PROGRESS ]
-LINUX / TERMUX       [ EXPLORING    ]
-PROGRAMMING          [ LEARNING     ]
-GIT & GITHUB         [ USING        ]
-UI EXPERIMENTS       [ BUILDING     ]
+<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,linux,bash,python,git,github,vscode&theme=dark" />"⌨ PROGRAMMING" ・ "⚙ ANDROID" ・ "☾ LINUX" ・ "✦ EXPERIMENTS"
 
----
+</div>---
 
-"04 // CURRENTLY LEARNING"
+<div align="center">✦ 04 — CURRENTLY LEARNING ✦
 
-- Understanding Android application architecture.
-- Improving Kotlin development skills.
-- Exploring Linux and terminal environments.
-- Learning better software design practices.
-- Building more useful applications.
-
----
-
-<a id="stats"></a>
-
-"05 // GITHUB STATISTICS"
-
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=rizkiwijay133-commits&show_icons=true&theme=tokyonight&hide_border=true" width="95%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizkiwijay133-commits&layout=compact&theme=tokyonight&hide_border=true" width="95%" /><img src="https://streak-stats.demolab.com?user=rizkiwijay133-commits&theme=tokyonight&hide_border=true" width="95%" /></div>---
-
-"06 // PERSONAL LOG"
-
-«"You don't need to know everything before you start creating something."»
-
-Every project begins with curiosity.
-
-Sometimes things work. Sometimes they break. Both are part of learning.
+</div>Topic| Focus
+Android| Application development
+Kotlin| Android programming
+Linux| Terminal environments
+Git| Version control
+UI Design| Interface experiments
 
 ---
 
-"07 // SECRET TERMINAL"
+<div align="center">✦ 05 — GITHUB STATISTICS ✦
 
-<details>
-<summary>▶ Execute hidden command</summary>$ musix --remember
+My activity in the development world.
 
-Loading memories...
-Searching for familiar echoes...
+<img src="https://github-readme-stats.vercel.app/api?username=rizkiwijay133-commits&show_icons=true&theme=tokyonight&hide_border=true&bg_color=10182B&title_color=83C9FF&icon_color=83C9FF" width="95%"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizkiwijay133-commits&layout=compact&theme=tokyonight&hide_border=true&bg_color=10182B&title_color=83C9FF" width="95%"/><img src="https://streak-stats.demolab.com?user=rizkiwijay133-commits&theme=tokyonight&hide_border=true&background=10182B&ring=83C9FF&fire=83C9FF" width="95%"/></div>---
 
-Some people are only passing through.
-But every journey leaves something behind.
+<div align="center">✦ 06 — LITTLE THINGS ✦
 
-[ PROCESS COMPLETED ]
+"♪ MUSIC" ・ "☕ EXPERIMENTS" ・ "⌨ TERMINAL" ・ "✧ ANIME"
+
+</div><details>
+<summary>🎸 Open the music room</summary>CURRENTLY LISTENING
+
+The 1975 — About You
+
+Some songs become attached to memories, even when the moments themselves have already passed.
 
 </details><details>
-<summary>▶ About my favorite character</summary>RYO YAMADA
-
-Bocchi the Rock!
-
-Bass player. Blue hair. Unusual personality.
-
-"[ CHARACTER STATUS: FAVORITE ]"
+<summary>🖥 Open the developer's hidden room</summary>╭────────────────────────────────────╮
+│       SECRET ROOM : UNLOCKED       │
+├────────────────────────────────────┤
+│                                    │
+│  Keep learning.                    │
+│  Keep experimenting.               │
+│  Keep making things.               │
+│                                    │
+│  [ THANK YOU FOR VISITING ]        │
+╰────────────────────────────────────╯
 
 </details>---
 
-<div align="center">╔══════════════════════════════════════════╗
-║                                          ║
-║          END OF TRANSMISSION             ║
-║                                          ║
-║       THANKS FOR VISITING MY PROFILE     ║
-║                                          ║
-║             KEEP CREATING.               ║
-║                                          ║
-╚══════════════════════════════════════════╝
+<div align="center">"✦" ─────── "♪" ─────── "✧" ─────── "♫" ─────── "✦"
 
-<img src="https://komarev.com/ghpvc/?username=rizkiwijay133-commits&style=pixel&color=203A5C&label=PROFILE+VISITORS" />RIZKI WIJAYA // 2026
+THANKS FOR VISITING!
+
+Every project starts with an idea.
+
+<img src="https://komarev.com/ghpvc/?username=rizkiwijay133-commits&style=for-the-badge&color=244C78&label=PROFILE+VISITORS"/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:10182B,40:244C78,100:6CA6D9&height=110&section=footer" width="100%"/>RIZKI WIJAYA © 2026
 
 </div>
+```
