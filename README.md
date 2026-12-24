@@ -1,110 +1,87 @@
-<div align="center">
+"> HELLO, WORLD!"
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:0A1128,100:00E5FF&height=210&section=header&text=Rizki%20Wijaya&fontColor=FFFFFF&fontSize=52&fontAlignY=36&animation=fadeIn" width="100%" alt="Rizki Wijaya" />
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=1000&color=73C5FF&center=true&vCenter=true&width=600&height=60&lines=WELCOME+TO+MY+DIGITAL+WORLD;RIZKI+WIJAYA+%2F+DEVELOPER;BUILDING+SOMETHING+NEW..." /><img src="https://capsule-render.vercel.app/api?type=rect&color=0:101820,50:203A5C,100:101820&height=3" width="100%"/>"RIZKI WIJAYA"
 
-<a href="https://github.com/rizkiwijay133-commits">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Rizki+Wijaya;Building+FloatDesk+for+Android;Exploring+Linux+and+Open+Source" alt="Typing introduction" />
-</a>
+Student • Hobbyist Developer • Tech Enthusiast
 
-**Student &nbsp;|&nbsp; Aspiring Software Developer**<br />
-Indonesia
+"[ SYSTEM ONLINE ]" " [ STATUS: BUILDING ]"
 
-<a href="https://github.com/rizkiwijay133-commits">github.com/rizkiwijay133-commits</a>
+</div>---
 
-<img src="https://komarev.com/ghpvc/?username=rizkiwijay133-commits&label=PROFILE+VIEWS&color=00E5FF&style=flat-square" alt="Profile views" />
+"01 // ABOUT ME"
 
-</div>
+name: Rizki Wijaya
+username: rizkiwijay133-commits
+role: Student & Hobbyist Developer
+focus:
+  - Android Development
+  - Linux & Termux
+  - System Customization
+  - Creative Experiments
 
-<br />
+currently_building:
+  - FloatDesk
+  - MUSIX
 
-<h2 align="center">About Me</h2>
+motto: "Learn, Build, Break, Repeat."
 
-<p align="center">
-I am a student from Indonesia with an interest in software development,<br />
-Android, Linux, and open source. I learn by building, experimenting,<br />
-and improving one detail at a time.
-</p>
+I'm a student interested in technology, software development, and experimenting with things that probably weren't designed to run on a phone.
 
-<p align="center">
-Currently developing <a href="https://github.com/rizkiwijay133-commits/FloatDesk"><b>FloatDesk</b></a>.
-</p>
+I enjoy turning random ideas into actual projects, exploring Linux environments, and building tools that make everyday technology more interesting.
 
-<br />
+"02 // MY PROJECTS"
 
-<h2 align="center">Tech Stack</h2>
+◈ FloatDesk
 
-<p align="center"><sub>Technologies and tools I use and explore</sub></p>
+An Android application inspired by desktop multitasking and floating window experiences.
 
-<p align="center">
-  <b>Languages</b><br /><br />
-  <img src="https://skillicons.dev/icons?i=kotlin,python,java&theme=dark" alt="Kotlin, Python, Java" />
-</p>
+- Customizable sidebar
+- Floating app launcher
+- Personalization options
+- Android overlay system
 
-<p align="center">
-  <b>Tools &amp; Platforms</b><br /><br />
-  <img src="https://skillicons.dev/icons?i=androidstudio,linux,debian,git,github,vscode,gradle&theme=dark" alt="Android Studio, Linux, Debian, Git, GitHub, VS Code, Gradle" />
-</p>
+Repository: "FloatDesk" (https://github.com/rizkiwijay133-commits/FloatDesk)
 
-<br />
+◈ MUSIX
 
-<h2 align="center">Featured Project</h2>
+A terminal-based music player designed to bring a different music experience to the command line.
 
-<h3 align="center"><a href="https://github.com/rizkiwijay133-commits/FloatDesk">FloatDesk</a></h3>
+- Terminal-based interface
+- Music search and playback
+- Keyboard navigation
+- Cross-platform experiments
+- Hidden achievements and Easter eggs
 
-<p align="center">
-An Android floating sidebar application with a modern interface,<br />
-designed to keep shortcuts within easy reach.
-</p>
+Repository: "MUSIX" (https://github.com/rizkiwijay133-commits)
 
-<p align="center">
-  <code>Floating Sidebar</code> &nbsp;
-  <code>Gesture Interaction</code> &nbsp;
-  <code>Quick Access</code> &nbsp;
-  <code>Custom UI</code>
-</p>
+"03 // TECH TOOLKIT"
 
 <p align="center">
-  <a href="https://github.com/rizkiwijay133-commits/FloatDesk"><b>View Repository →</b></a>
-</p>
+<img src="https://skillicons.dev/icons?i=androidstudio,kotlin,java,linux,bash,python,git,github,vscode" />
+</p>Main interests:
 
-<br />
+- Android & Kotlin
+- Termux and Linux environments
+- Git and GitHub
+- UI customization
+- Terminal applications
 
-<h2 align="center">GitHub Statistics</h2>
+"04 // GITHUB STATISTICS"
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rizkiwijay133-commits&theme=tokyonight" height="175" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rizkiwijay133-commits&theme=tokyonight" height="175" alt="Top Languages" />
-</p>
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=rizkiwijay133-commits&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=73C5FF&icon_color=73C5FF" width="95%"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizkiwijay133-commits&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=73C5FF" width="95%"/><img src="https://streak-stats.demolab.com?user=rizkiwijay133-commits&theme=tokyonight&hide_border=true&background=0D1117" width="95%"/></div>"05 // PHILOSOPHY"
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rizkiwijay133-commits&background=0A1128&border=00E5FF&ring=00E5FF&fire=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E&stroke=1F2A44" height="180" alt="GitHub Streak" />
-</p>
+«"The best way to understand technology is to experiment with it."»
 
-<br />
+I don't want to just use technology.
 
-<h2 align="center">Contribution Activity</h2>
+I want to understand how it works, modify it, and eventually create something of my own.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rizkiwijay133-commits&bg_color=0A1128&color=C9D1D9&line=00E5FF&point=FFFFFF&area=true&area_color=00E5FF&hide_border=true" width="100%" alt="Contribution Activity Graph" />
-</p>
+---
 
-<br />
+<div align="center">"THANKS FOR VISITING!"
 
-<h2 align="center">Currently Learning</h2>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:203A5C,100:73C5FF&height=100&section=footer"/>"[ END OF TRANSMISSION ]"
 
-<p align="center">
-  <b>Android Development</b> &nbsp;·&nbsp; <b>Kotlin</b> &nbsp;·&nbsp; <b>Python</b><br />
-  <b>Linux</b> &nbsp;·&nbsp; <b>UI/UX</b> &nbsp;·&nbsp; <b>Git</b>
-</p>
+Keep experimenting. Keep creating.
 
-<br />
-
-<div align="center">
-
-<i>Learning with curiosity, building with intention.</i>
-
-<a href="https://github.com/rizkiwijay133-commits"><b>@rizkiwijay133-commits</b></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:0A1128,100:00E5FF&height=110&section=footer" width="100%" alt="" />
-
-</div>
+<img src="https://komarev.com/ghpvc/?username=rizkiwijay133-commits&style=pixel&color=73C5FF&label=PROFILE+VISITORS"/></div>
