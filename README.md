@@ -159,4 +159,3 @@ Bass player. Blue hair. Unusual personality.
 <img src="https://komarev.com/ghpvc/?username=rizkiwijay133-commits&style=pixel&color=203A5C&label=PROFILE+VISITORS" />RIZKI WIJAYA // 2026
 
 </div>
-```
